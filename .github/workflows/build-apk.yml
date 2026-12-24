@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-      - studious-giggle
   workflow_dispatch:
 
 permissions:
