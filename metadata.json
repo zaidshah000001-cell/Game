@@ -1,0 +1,6 @@
+{
+  "name": "Prism Break",
+  "description": "Fast-paced neon arcade brick-breaker on a crisp luminous canvas with responsive paddle physics, multi-ball and laser power-ups, screen-shake feedback, bosses every 5 stages, and a local leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
